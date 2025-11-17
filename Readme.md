@@ -26,39 +26,20 @@ This system works seamlessly on the web and mobile via AppSheet.
 
 ---
 
-## 📁 Repository Structure
+## 📸 Screenshots
 
-```
-├── README.md
-├── screenshots/
-│   ├── customers_form.png
-│   ├── orders_view.png
-│   ├── measurements_view.png
-│   └── search_functionality.png
-└── workflow/
-    ├── crm_architecture_diagram.png
-    └── logic_flowchart.png
-```
+### Web Dashboard view
+![Home page](dashboard_view.png)
 
-You can upload your actual images to the `screenshots/` and `workflow/` folders when you clone the repository.
+### Customer Details View
+![Customer Info/Deatils](details_view.png)
 
----
+### phone number search view
+![Customer Search Using Phone number](phone_number_search_view.png)
 
-## 🔗 Screenshot Links (Placeholders)
+### Backend Data View
+![DataBase View](data_import_view.png)
 
-Replace these URLs with your GitHub raw links:
-
-- **Customer Registration Form**  
-  `screenshots/customers_form.png`
-
-- **Orders Table & Linked Records**  
-  `screenshots/orders_view.png`
-
-- **Measurements Linked to Customer**  
-  `screenshots/measurements_view.png`
-
-- **Search & Filter Returning Linked Data**  
-  `screenshots/search_functionality.png`
 
 ---
 
